@@ -1,0 +1,1 @@
+{"description":"Scene-locked animation formula for Milo the Orange Cat and the Rain Lantern — a prompt template, workflow, tool chain and scene-by-scene application a studio can hand to a model.","license":"MIT","main":"main.ts","name":"makefun-milo-animation-formula","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
